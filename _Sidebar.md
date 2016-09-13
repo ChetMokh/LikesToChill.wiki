@@ -1,1 +1,1 @@
-[Functionality:]
+**Functionality:**
